@@ -119,7 +119,7 @@
   var SCENARIOS = [
     {
       id: 'S0', title: '초기 시드 · 와인 모임 (가상) — 미분류 알레르기 → B1 보류',
-      actor: 'a', actorLabel: '김지현 (demo_a)', slug: 'demo-room-1',
+      actor: 'a', actorLabel: '가상테스터A (demo_a)', slug: 'demo-room-1',
       expect: '원본 시드 그대로. Must Avoid 갑각류 · 배지 2개(알레르기 정보 확인 필요 1명 · 분류 불가 알레르기 1건 → 추천 보류) · 후보 0. 외부 요약 미리보기: 추천 메뉴 줄 없음 · 고정 안내 3줄.'
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       id: 'QA-08', title: '최상위 명함첩 내비게이션 (내 카드 · 내 모임 · 명함첩)',
-      actor: 'a', actorLabel: '김지현 (demo_a)', slug: 'demo-room-1',
+      actor: 'a', actorLabel: '가상테스터A (demo_a)', slug: 'demo-room-1',
       expect: '상단 최상위 탭 = 내 카드 · 내 모임 · 명함첩(네트워크 없음) · 하위 = 저장한 명함 · 검색 · 팔로워 · 요청(중복 명함첩 없음) · 명함첩 탭 → 목록 제목 "저장한 명함" · 요청 대기 시 "명함첩 (N)" 배지.'
     }
   ];
